@@ -1,0 +1,3 @@
+# TLS private keys and secrets made from them
+tls.key
+https/selfsigned/
